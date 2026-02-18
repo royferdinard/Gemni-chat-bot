@@ -148,7 +148,7 @@ const getBotReply = (msg) => {
         return "Do you mean this ones- 😅 😅 😅 😊 😊 😊 🤖 🤖 🤖 👋 👋 👋!!!";
     }
     if (/(software)/.test(text)) {
-        return "A software is a set of instruction used to guide a computer on how to perform a task. Do you need more ifnformation ?";
+        return "A software is a set of instruction used to guide a computer on how to perform a task. Do you need more information ?";
     }
     if (/(computer)/.test(text)) {
         return "A computer is an electronic devece that is capable of receiving input data, perform sequences of operation to produce an out put known as information. Computer has several charateristics that include: deligent, fast, memory, versatile, reliable, accurate among others.";
